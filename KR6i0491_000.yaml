@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0491/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 曼殊室利呪藏中校量數珠功德經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0787.xml
+    old_id: T17n0787
+hash: sha256:b5480aab7c1ec5539c770bdfa7d53e499fee265247a4b82e37a70bd7690acc93
