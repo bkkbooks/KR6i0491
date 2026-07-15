@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0491/v1
 canonical_location: https://kanripo.org/bkk/KR6i0491/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 曼殊室利呪藏中校量數珠功德經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0491_000.yaml, hash: 'sha256:b5480aab7c1ec5539c770bdfa7d53e499fee265247a4b82e37a70bd7690acc93'}
-  - {seq: 1, filename: KR6i0491_001.yaml, hash: 'sha256:b1de25e6e5705410690f6939cf465ec5d59e43a71008aff16611147b2f6431f6'}
+  - {seq: 1, filename: KR6i0491_001.yaml, hash: 'sha256:2940a5e7801f0a7af2789c70423ce26a43eb237fa906c36c911612be80074f0d'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0491_000.markers.yaml, hash: 'sha256:e658f2f1bb513f340d76f962fd5253e0b6c3eaaf37107ae359f038d818860fd5'}
-  - {seq: 1, role: markers, filename: assets/KR6i0491_001.markers.yaml, hash: 'sha256:8ea5aeef0c5e5ba263a7af4657bcbba4f69788f4b054a5fe2f8c13577fcdcc2f'}
+  - {seq: 1, role: markers, filename: assets/KR6i0491_001.markers.yaml, hash: 'sha256:f6830417fcdf744d0527befdc7aa7de8de310f4ef13cd568f0d2a19562f4c918'}
 table_of_contents:
 - ref:
     seq: 1
@@ -51,4 +51,7 @@ table_of_contents:
     經'
   type: juan
   level: 1
-hash: sha256:0702abb01e39ddce92315d540cf6a9fed301095b0d7d93d9b5ca8db015977ed4
+hash: sha256:db374997fbff0e74c00ce90c0092e165342375db2d0704546352f3daa746fa57
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
